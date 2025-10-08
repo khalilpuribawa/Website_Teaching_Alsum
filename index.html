@@ -6,17 +6,69 @@
     <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
     <title>Web Portfolio</title>
 </head>
-<body>
-    <div>
-        <nav class="flex justify-between items-center p-4 text-black">
-            <a href="#" class="pl-20 py-3 font-bold text-2xl">PORTFOLIO</a>
-            <ul class="flex gap-8 pr-10">
-                <li><a href="#">Home</a></li>
+<body class="p-0">
+    <div class="px-20">
+        <nav class="flex justify-between items-center  text-black py-5">
+            <a href="#" class="py-3 font-bold text-2xl">PORTOFOLIO</a>
+            <ul class="flex gap-8 pr-20">
+                <li style="color: #ED475B;"><a href="#">Home</a></li>
                 <li><a href="#">Service</a></li>
                 <li><a href="#">Blog</a></li>
                 <li><a href="#">Contact</a></li>
             </ul>
         </nav>
     </div>
+    <section class="flex justify-between pt-15 items-start text-center mt-20 px-20">
+        <div>
+            <h1 class="text-6xl text-left font-extrabold mb-4 font-poppins">HI’ I AM <span style="color: #ED475B;">(Nama Sendiri)</span></h1>
+            <h2 class="text-2xl text-left font-semibold mb-4 font-poppins">I AM a 10th Grade Student at Al-Azhar Summarecon</h2>
+            <p class="text-lg pt-8 mb-6 text-left font-poppins">Lorem ipsum dolor sit amet consectetur adipisicing elit. In porro <br> quia officia consectetur. Quisquam tenetur magnam ratione laborum sit iure <br> similique praesentium sapiente voluptatibus et?<p>
+            <div class="flex gap-6 pt-8 mb-10 h-50 w-50">
+                <button><img src="asset/Teaching Practice/whatsapp logo.svg"></button>
+                <button><img src="asset/Teaching Practice/instagram logo.svg"></button>
+                <button><img src="asset/Teaching Practice/twitter logo.svg"></button>
+                <button><img src="asset/Teaching Practice/facebook logo.svg"></button>
+            </div>
+        </div>
+        <img class="scale-90 -translate-y-30" src="asset/man leaning on chair.svg" alt="">
+
+    </section>
+    <section class="flex flex-row items-center justify-around mt-10 px-20 pb-50">
+        <img src="asset/Aboutme.svg" alt="gambar-Aboutme" class=" mb-6 mr-10 scale-100">
+        <div class="flex flex-col pl-15">
+            <h1 class="text-6xl font-medium my-2 font-poppins">ABOUT <span class="text-[#ED475B] font-poppins">ME?</span></h1>
+            <h3 class="text-2xl mb-4 font-poppins">I AM a 10th Grade Student at Al-Azhar Summarecon</span></h3>
+            <p class="pt-6 text-lg mb-4 text-[#8B8989] font-poppins">Lorem, ipsum dolor sit amet consectetur adipisicing elit. Totam quisquam, vitae consequuntur illum quaerat, ipsum error dolore nulla et laudantium necessitatibus accusantium. Accusantium quas totam deserunt alias itaque magnam obcaecati, ducimus natus, consectetur est in molestias cumque. Assumenda, repellendus debitis.</p>
+        </div>
+    </section>
+    <section class="bg-gray-200 w-full px-20 py-5">
+      <div class="w-full h-full flex justify-between items-center">
+
+        <div class="items-start pt-5">
+          <h1 class="text-5xl font-bold mb-1">PORTFOLIO</h1>
+          <p class="pt-2 text-sm mb-6 text-[#ED475B]">
+            Discover my projects, skills, <br />
+            and experience in web development.
+          </p>
+        </div>
+
+        <div class="w-fit h-fit px-8 py-4 rounded-lg">
+          <div class="flex gap-8">
+            <a href="#">Home</a>
+            <a href="#">Service</a>
+            <a href="#">Blog</a>
+            <a href="#">Contact</a>
+          </div>
+        </div>
+
+        <div>
+          <div class="flex gap-4">
+            <button class="bg-white border border-gray-300 text-black px-10 py-2 rounded-lg">Click Here</button>
+            <button class="bg-[#ED475B] text-white px-10 py-2 rounded-lg">Contact</button>
+          </div>
+        </div>
+
+      </div>
+    </section>
 </body>
 </html>
